@@ -19,6 +19,8 @@ async def whoami():
 
 ## Things I've built
 
+**[Layah](https://www.layah.in)** turns one topic into a whole lesson: plan, activity sheets, worksheets, question paper and slides. It's live, and I work on it end to end with a partner. Teachers get their evenings back. I get the bug reports.
+
 **[LLM Relay](https://github.com/UvaisSolanki/llm-relay)** sits between your app and its LLM providers. When one falls over, it moves requests to another. There's a dashboard where you can switch a provider off and watch the traffic reroute, which is more fun than it should be.
 
 **RoadOps** tracks the material that goes into building roads. Yes, I wrote software for gravel. It's great.
