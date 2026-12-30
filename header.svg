@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="Terminal booting up a backend developer called Uvais while a rubber duck supervises">
+<style>
+text{font:16px ui-monospace,Consolas,Menlo,monospace;fill:#d7dce2}
+.g{fill:#7ee0a1}.y{fill:#ffd166}.r{fill:#ff8a7a}
+.l{animation:in .2s both}
+@keyframes in{from{opacity:0}}
+.c{animation:b 1s steps(2) infinite}
+@keyframes b{50%{opacity:0}}
+.d{animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-7px)}}
+@media (prefers-reduced-motion:reduce){.l,.c,.d{animation:none}}
+</style>
+<rect width="760" height="330" rx="12" fill="#12161c"/>
+<path d="M0 36V12A12 12 0 0 1 12 0H748A12 12 0 0 1 760 12V36Z" fill="#222933"/>
+<circle cx="22" cy="18" r="6" fill="#ff8a7a"/><circle cx="42" cy="18" r="6" fill="#ffd166"/><circle cx="62" cy="18" r="6" fill="#7ee0a1"/>
+<text x="380" y="23" text-anchor="middle">uvais@backend: ~</text>
+<text x="24" y="72"><tspan class="g">$</tspan> uvicorn uvais:app --reload</text>
+<text class="l" style="animation-delay:.7s" x="24" y="104"><tspan class="g">INFO</tspan>  Loading brain... 200 OK</text>
+<text class="l" style="animation-delay:1.3s" x="24" y="134"><tspan class="g">INFO</tspan>  Connected to MongoDB</text>
+<text class="l" style="animation-delay:1.9s" x="24" y="164"><tspan class="y">WARN</tspan>  Sleep schedule not found, using null</text>
+<text class="l" style="animation-delay:2.5s" x="24" y="194"><tspan class="r">ERR </tspan>  Missing semicolon (this is Python)</text>
+<text class="l" style="animation-delay:3.1s" x="24" y="224"><tspan class="y">WARN</tspan>  Valorant.exe wants your attention</text>
+<text class="l" style="animation-delay:3.7s" x="24" y="254"><tspan class="g">INFO</tspan>  Duck consulted. Bug fixed.</text>
+<text class="l" style="animation-delay:4.3s" x="24" y="294"><tspan class="g">READY</tspan> Uvais running on localhost:3am <tspan class="c">█</tspan></text>
+<g class="l" style="animation-delay:3.7s"><rect x="520" y="62" width="216" height="58" rx="10" fill="#d7dce2"/><path d="M630 118l10 20 10-20z" fill="#d7dce2"/>
+<text x="628" y="86" text-anchor="middle" style="fill:#12161c">Did you read</text><text x="628" y="107" text-anchor="middle" style="fill:#12161c">the error message?</text></g>
+<g class="d"><path d="M540 226q30 14 52-4h70q34-2 46-26 14 74-56 86h-52q-56-4-60-56z" fill="#ffd166"/><circle cx="600" cy="190" r="38" fill="#ffd166"/><path d="M566 184l-34 10q8 16 36 12z" fill="#ff9f43"/><circle cx="588" cy="180" r="5" fill="#12161c"/><path d="M618 238q30 22 58-6" fill="none" stroke="#e0a93a" stroke-width="5" stroke-linecap="round"/></g>
+</svg>
