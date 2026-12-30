@@ -19,6 +19,8 @@ async def whoami():
 
 ## Things I've built
 
+**[LLM Relay](https://github.com/UvaisSolanki/llm-relay)** sits between your app and its LLM providers. When one falls over, it moves requests to another. There's a dashboard where you can switch a provider off and watch the traffic reroute, which is more fun than it should be.
+
 **RoadOps** tracks the material that goes into building roads. Yes, I wrote software for gravel. It's great.
 
 - [roadops-api](https://github.com/UvaisSolanki/roadops-api): the FastAPI backend, for capturing material receipts and working out where it all went
