@@ -1,87 +1,55 @@
+<img src="./header.svg" width="100%" alt="A terminal boots up a backend developer called Uvais. The log warns about a missing sleep schedule and Valorant. A rubber duck asks: did you read the error message?">
 
+# Hi, I'm Uvais. I make servers say `200 OK`.
 
-<div  id="header"  align="center">
+I'm a backend developer who studied electronics, then found out software lets you undo things. I build APIs, argue with databases, and get far too happy when a test goes green.
 
-<img  src="https://64.media.tumblr.com/b82973324ac774fa3d31ea47545b15f0/tumblr_ng63otN1Nc1rx9nz2o1_500.gifv"  width="200"/>
+```python
+@app.get("/uvais")
+async def whoami():
+    return {
+        "role": "backend developer",
+        "degree": "electronics engineering (the soldering iron misses me)",
+        "currently_learning": ["DevOps", "system design", "AI/ML"],
+        "favourite_status_code": 418,
+        "off_duty": "Valorant",
+        "bugs": None,  # TODO: stop lying in production
+    }
+```
 
-</div>
+## Things I've built
 
-<h1  align="center"> Me starting a project! </h1>
+**RoadOps** tracks the material that goes into building roads. Yes, I wrote software for gravel. It's great.
 
-<p  align="center">
+- [roadops-api](https://github.com/UvaisSolanki/roadops-api): the FastAPI backend, for capturing material receipts and working out where it all went
+- [roadops-web](https://github.com/UvaisSolanki/roadops-web): the TypeScript front end, for people who don't enjoy reading JSON
 
-<p  align="center">
+**[Dijkstra](https://github.com/UvaisSolanki/Dijkstra)** finds the shortest path between two points. I still take the longest one when debugging.
 
-<img  src="https://readme-typing-svg.demolab.com/?lines=Hi👋, I'm Mohammad Uvais; 🧑‍💻 A Full Stack Developer; Love to solve problems in Cpp ;&font=Fira%20Code&center=true&width=380&height=50&duration=4000&pause=1000">
+## My stack, by relationship status
 
-*About Me*:<br>
+| Tech | Status |
+| --- | --- |
+| Python, FastAPI | Married |
+| Node.js, Express | Still very close |
+| MongoDB | Finishes my sentences, doesn't enforce a schema |
+| PostgreSQL | Enforces a schema. I needed that. |
+| TypeScript, React | We work well together, in small doses |
+| Docker | Works on my machine, so I shipped my machine |
+| C++ | First love. Left me with a segfault. |
+| CSS | It's complicated |
 
-I am Currently a 4th year Electronics and Communication Student at Bangalore Institute of Technology.<br>
+## Open a connection
 
-🌱 I’m learning <b>to integrate machine learning in web development.</b><br>
+I'm up for collaborating on open source, especially anything with an API in it.
 
-👯 I’m looking to collaborate on <b>Open source Projects.</b><br>
+[LinkedIn](https://www.linkedin.com/in/uvais-solanki-6504b8297) · [uvaissolanki506@gmail.com](mailto:uvaissolanki506@gmail.com)
 
-📫 How to reach me <b>uvaissolanki506@gmail.com
-</b><br>
+<details>
+<summary>Do not click this</summary>
 
-⚡ Fun fact <b>I love to play Valo!</b>
+<br>
 
- 
+`403 Forbidden`. You'd make a good QA engineer.
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-
-
-### Frontend  
-<div align="center">  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://www.electronjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/electron-original.svg" alt="Electron" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="33%">
-
-
-
-### Backend  
-<div align="center">  
-<a href="https://www.cplusplus.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" alt="Express.js" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="33%">
-
-
-
-### DevOps  
-<div align="center">  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-</div>
-
-</td></tr></table>  
-
-<br/>  
-
-</td><td valign="top" width="33%">
-
-
-## Socials
-
-<p  align="left">
-
-
-<p align="left">
-<a href="[https://linkedin.com/in/rajarshidatta05](https://www.linkedin.com/in/uvais-solanki-6504b8297)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linkedin.svg" alt="LinkedIn" height="30" width="40" /></a>
-
-</p>
-
+</details>
