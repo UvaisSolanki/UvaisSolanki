@@ -24,8 +24,6 @@ async def whoami():
 - [roadops-api](https://github.com/UvaisSolanki/roadops-api): the FastAPI backend, for capturing material receipts and working out where it all went
 - [roadops-web](https://github.com/UvaisSolanki/roadops-web): the TypeScript front end, for people who don't enjoy reading JSON
 
-**[Dijkstra](https://github.com/UvaisSolanki/Dijkstra)** finds the shortest path between two points. I still take the longest one when debugging.
-
 ## My stack, by relationship status
 
 | Tech | Status |
