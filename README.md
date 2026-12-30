@@ -25,6 +25,8 @@ async def whoami():
 
 **[Slipway](https://github.com/UvaisSolanki/slipway)** is a small deployment platform. Push some code, and it builds it, checks it and launches it, while the old version keeps serving. If the new one is broken, it never leaves the ramp. Yes, the dashboard has ships.
 
+**[Ask Your Database](https://github.com/UvaisSolanki/ask-your-database)** turns a plain English question into SQL, runs it safely and shows you the query, so you can check its homework. The AI can read the data but not change it. I've met AI.
+
 ## My stack, by relationship status
 
 | Tech | Status |
